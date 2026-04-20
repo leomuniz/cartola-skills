@@ -1,0 +1,3 @@
+# Este arquivo existe só pra manter a pasta `historico/` no repo.
+# Os snapshots de rodadas serão salvos aqui pela skill `cartola-dados`:
+#   historico/<ano>/rodada-<NN>/
